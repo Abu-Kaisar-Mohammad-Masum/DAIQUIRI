@@ -1,0 +1,8 @@
+transformers==4.51.3
+datasets==3.5.0
+accelerate==1.6.0
+hqq==0.2.5
+nvidia-ml-py
+numpy<2
+sentencepiece
+matplotlib
